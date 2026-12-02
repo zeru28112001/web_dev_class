@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* hover
+        active
+        focus
+        nth-child(even or odd) */
+
+      .hoverBtn {
+        background-color: white;
+        color: black;
+        border: 2px solid black;
+        padding: 10px 20px;
+        font-size: 20px;
+        border-radius: 5px;
+      }
+      .hoverBtn:hover {
+        background-color: red;
+        color: white;
+        border: 2px solid red;
+        box-shadow: 0px 0px 10px 5px red;
+
+        transition: all 0.1s ease;
+
+        /* transform: translate(5px); */
+        /* ရှေ့က value က X ဝင်ရိုးတန်းအလုပ်လုပ်တယ် နောက်က value က Y ဝင်ရိုးတန်းအလုပ်လုပ်တယ် */
+        /* transform: translateX(5px); */
+        /* transform: translateY(5px); */
+
+        /* transform: scale(0.5); */
+        /* sacle မှာ 1 က default size ဖြစ်တယ်
+        1.5 ဆိုရင် 1.5 times အရပ်ကြီးသွားတယ်
+        0.5 ဆိုရင် 0.5 times အရပ်သေးသွားတယ် */
+        /* tranform ထဲမှာ translate, scale, rotate, အစ တခြားရှိသည် */
+
+        /* transform: rotate(15deg); */
+
+        transform: translate(10px, 15px) scale(0.5) rotate(15deg);
+      }
+
+      .activeBtn {
+        background-color: white;
+        color: black;
+        border: 2px solid black;
+        padding: 10px 20px;
+        font-size: 20px;
+        border-radius: 5px;
+      }
+
+      .activeBtn:active {
+        background-color: red;
+        color: white;
+        border: 2px solid red;
+        box-shadow: 0px 0px 10px 5px red;
+        transition: all 1s ease;
+      }
+      .focus_input {
+        padding: 10px 20px;
+        font-size: 20px;
+        border-radius: 5px;
+        border: 2px solid black;
+        outline: none;
+      }
+      .focus_input:focus {
+        border: 2px solid red;
+        box-shadow: 0px 0px 10px 5px red;
+        transition: all 0.4s ease;
+      }
+
+      .list {
+        margin-top: 20px;
+        width: 250px;
+        padding: 0;
+        list-style: none;
+      }
+
+      .list li {
+        padding: 10px;
+        border: 1px solid #ccc;
+        transition:
+          background-color 0.3s ease,
+          padding-left 0.3s ease;
+      }
+
+      .list li:nth-child(5) {
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="hoverBtn">Button</button>
+    <br /><br />
+    <button class="activeBtn">Button</button>
+    <br /><br /><br />
+    <input type="text" class="focus_input" placeholder="Enter your name" />
+    <br /><br /><br />
+
+    <ul class="list">
+      <li>Item 1</li>
+      <li>Item 2 (even)</li>
+      <li>Item 3 (3rd child)</li>
+      <li>Item 4 (even)</li>
+      <li>Item 5</li>
+    </ul>
+  </body>
+</html>
